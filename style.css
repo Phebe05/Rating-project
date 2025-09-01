@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Helvetica', sans-serif;
+    color: white;
+}
+
+.container {
+
+    background-image: linear-gradient(to top right, rgb(14, 13, 13), rgb(33, 33, 33));
+    height: 50%;
+    width: 25%;
+    border-radius: 10px;
+    position: relative;
+
+}
+
+.container-contents {
+    margin: auto;
+    display: block;
+    padding: 20px;
+    max-width: 20em;
+
+
+}
+
+input[type="submit"] {
+    position: absolute;
+    background-color: orangered;
+    width: 70%;
+    height: 10%;
+    border-radius: 15px;
+    margin: auto;
+    display: block;
+    font-weight: bold;
+    bottom: 15px;
+    left: 50px;
+}
+
+input[type="submit"]:active {
+    background-color: white;
+}
+
+.buttonOne {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #2e2b2b;
+    color: orangered;
+
+}
+
+.buttonOne:active {
+    background-color: orangered;
+}
+
+.container-paragraph {
+    font-weight: lighter;
+    padding-top: 10px;
+
+
+}
+
+.buttonContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 30px;
+    color: #fff;
+}
+
+.container-star {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: #2e2b2b;
+    margin-bottom: 10px;
+    color: orangered;
+    position: relative;
+}
+
+.container-star img {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* shifts the image back to center */
+}
+
+
+.hidden {
+    display: none;
+
+}
+
+.responseContainer {
+    display: flex;
+    height: 100vh;
+    text-align: center;
+
+}
+
+#response {
+    padding: 16px;
+    background-image: linear-gradient(to top right, rgb(14, 13, 13), rgb(33, 33, 33));
+    height: 50%;
+    width: 45%;
+    border-radius: 10px;
+    margin: auto
+}
+
+.numberRatings {
+    background-color: #2e2b2b;
+    width: 50%;
+    height: 10%;
+    border-radius: 10px;
+    color: orangered;
+    margin: auto;
+    text-align: center;
+    padding: 2.5px;
+
+
+
+}
+
+h2 {
+    text-align: center;
+}
+
+.centeredText {
+    text-align: center;
+}
+
+img {
+    margin-bottom: 20px;
+}
+
+@media (max-width: 905px) {
+
+    .container,
+    #response {
+        width: 80vw;
+        height: auto;
+    }
+}

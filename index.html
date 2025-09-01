@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rating page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="https://kit.fontawesome.com/8224f53ed6.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container" id="containerId">
+        <div class="container-contents">
+            <div class="container-star">
+                <img src="images/icon-star.svg" alt="Star">
+            </div>
+            <div class="container-h3">
+                <p>
+                <h3>How did we do?</h3>
+                </p>
+            </div>
+            <div class="container-paragraph">
+                <p>Please let us know how we did with your support request. All feedback is appreciated to help us
+                    improve
+                    our offering</p>
+            </div>
+
+            <div class="buttonContainer" id="ButtonContainerId">
+                <button class="buttonOne" id="ButtonOne">1</button>
+                <button class="buttonOne" id="ButtonTwo">2</button>
+                <button class="buttonOne" id="ButtonThree">3</button>
+                <button class="buttonOne" id="ButtonFour">4</button>
+                <button class="buttonOne" id="ButtonFive">5</button>
+            </div>
+
+            <form id="myForm"><input type="submit" value="SUBMIT"></form>
+        </div>
+
+
+    </div>
+    <div class="responseContainer">
+        <div id="response" class="hidden">
+            <img src="images/illustration-thank-you.svg" alt="thanks">
+
+
+            <div class="numberRatings">
+                <p>You selected <span id="countDisplay"> </span> out of 5</p>
+            </div><br>
+            <h2>Thank you!</h2><br>
+            <p class="centeredText">We appreciate you taking the time to give a rating. If you ever need more support,
+                don't hesitate to get
+                in touch!</p>
+        </div>
+    </div>
+</body>
+
+</html>
